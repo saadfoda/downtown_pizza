@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Ordering System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main class="card">
+        <h1>Downtown Pizzeria Ordering System</h1>
+
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Customer Information</legend>
+                <div class="form-grid">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" minlength="2" required placeholder="Enter your full name">
+
+                    <label for="address">Address:</label>
+                    <input type="text" id="address" name="address" required placeholder="Enter your address ">
+
+                    <label for="phone">Phone:</label>
+                    <input type="tel" id="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required
+                        placeholder="123-456-7890">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>The Order</legend>
+                <div class="form-grid">
+                    <label>Crust:</label>
+                    <div class="flex-row"> <input type="radio" id="thin" name="crust" value="Thin" required>
+                        <label for="thin">Thin</label>
+                        <input type="radio" id="classic" name="crust" value="Classic">
+                        <label for="classic">Classic</label>
+                        <input type="radio" id="deep" name="crust" value="DeepDish">
+                        <label for="deep">Deep Dish</label>
+                    </div>
+
+                    <label>Toppings:</label>
+                    <div class="flex-row wrap"> <input type="checkbox" id="pep" name="toppings" value="pepperoni">
+                        <label for="pep">Pepperoni</label>
+                        <input type="checkbox" id="mush" name="toppings" value="mushrooms">
+                        <label for="mush">Mushrooms</label>
+                        <input type="checkbox" id="olive" name="toppings" value="olives">
+                        <label for="olive">Olives</label>
+                        <input type="checkbox" id="gp" name="toppings" value="peppers">
+                        <label for="gp">Green Peppers</label>
+                    </div>
+
+                    <label for="quantity">Quantity:</label>
+                    <input type="number" id="quantity" name="quantity" placeholder="1" min="1" max="10" required>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Delivery and Payment</legend>
+                <div class="form-grid">
+                    <label for="instructions">Delivery Instructions:</label>
+                    <textarea id="instructions" name="instructions" rows="3"></textarea>
+                    <label for="del-time">Delivery Date & Time:</label>
+                    <input type="datetime-local" id="del-time" name="del-time" min="2026-02-01T00:00" required>
+
+                    <label for="payment">Payment Method:</label>
+                    <select id="payment" name="payment" required>
+                        <option value="">Select a payment method</option>
+                        <option value="cash">Cash</option>
+                        <option value="card">Card</option>
+                        <option value="debit">Debit</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <div class="button-row">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+
+        <aside>
+            <table>
+                <caption>Order Summary</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Item</th>
+                        <th scope="col">Description</th>
+                        <th scope="col">Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Large Pizza</td>
+                        <td>Thin, Pepperoni</td>
+                        <td>$18.00</td>
+                    </tr>
+                    <tr>
+                        <td>Delivery</td>
+                        <td>Standard</td>
+                        <td>$5.00</td>
+                    </tr>
+                    <tr>
+                        <td>Toppings</td>
+                        <td>Pepperoni, Mushrooms</td>
+                        <td>$4.00</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th colspan="2">Total</th>
+                        <td>$27.00</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </aside>
+    </main>
+</body>
+
+</html>
